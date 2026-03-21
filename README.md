@@ -1,2 +1,3 @@
-# hyper-fintech-app-be0f
-Automated issue comment bot repository for Hyper Fintech App
+# Hyper Fintech App Be0F
+
+Automated issue comment bot repository.
